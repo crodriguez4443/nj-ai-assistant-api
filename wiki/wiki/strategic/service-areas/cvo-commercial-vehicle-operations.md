@@ -7,28 +7,11 @@ Freight credentialing, electronic screening, HAZMAT tracking, oversize/overweigh
 ### Commercial Vehicle Operations
 *Credentialing, screening, HAZMAT, fleet management, freight administration, road weather, drayage optimization, HAZMAT security, driver logs, intelligent access, speed compliance, international border (also: hazardous material, hazardous materials, dangerous goods, HAZMAT routing; also: winter maintenance, anti-icing, de-icing, snow removal, weather responsive management)*
 
-- [mpSH119_CVO03-02](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH119_CVO03-02)
-- [mpSH126_CVO03-02](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH126_CVO03-02)
-- [mpSH27_CVO03-02](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH27_CVO03-02)
-- [mpSH56_CVO03-02](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH56_CVO03-02)
-  - *Implements:* [CV On-Board Cargo Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=145), [CV On-Board Electronic Screening Support](https://www.consystec.com/nj/web/funreq.htm?id=189), [CV On-Board Safety and Security](https://www.consystec.com/nj/web/funreq.htm?id=197), [CVAC Information Exchange](https://www.consystec.com/nj/web/funreq.htm?id=185), [CVAC Safety and Security Administration](https://www.consystec.com/nj/web/funreq.htm?id=186), [CVCE Citation and Accident Electronic Recording](https://www.consystec.com/nj/web/funreq.htm?id=199), [CVCE Electronic Screening](https://www.consystec.com/nj/web/funreq.htm?id=187), [CVCE Weigh-In-Motion](https://www.consystec.com/nj/web/funreq.htm?id=347)
-- [mpSH126_CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH126_CVO04-01)
-- [mpSH126_CVO04-03](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH126_CVO04-03)
-- [mpSH178_CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH178_CVO04-01)
-- [mpSH180_CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH180_CVO04-01)
-- [mpSH181_CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH181_CVO04-01)
-- [mpSH27_CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH27_CVO04-01)
-- [mpSH27_CVO04-03](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH27_CVO04-03)
-- [mpSH56_CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH56_CVO04-01)
-- [mpSH56_CVO04-03](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH56_CVO04-03)
-  - *Implements:* [CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=201), [CVAC Information Exchange](https://www.consystec.com/nj/web/funreq.htm?id=185), [Fleet Administration](https://www.consystec.com/nj/web/funreq.htm?id=194), [Fleet Credentials and Taxes Management and Reporting](https://www.consystec.com/nj/web/funreq.htm?id=316)
-- [mpSH7_CVO08-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_CVO08-01(NJDOT))
-- [mpSH128_CVO09-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_CVO09-01(XCM))
-- [mpSH130_CVO09-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_CVO09-01(XCM))
-- [mpSH1_CVO09-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_CVO09-01(XCM))
-- [mpSH204_CVO09-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_CVO09-01(XCM))
-- [mpSH2_CVO09-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH2_CVO09-01(XCM))
-  - *Implements:* [CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=201), [TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95), [TIC Freight-Specific Travel Planning](https://www.consystec.com/nj/web/funreq.htm?id=196), [TIC Interactive Traveler Information](https://www.consystec.com/nj/web/funreq.htm?id=177)
+- [Service Package CVO03-02](https://www.consystec.com/nj/web/spinstance.htm?id=/CVO03-02)
+- [Service Package CVO04-01](https://www.consystec.com/nj/web/spinstance.htm?id=/CVO04-01)
+- [Service Package CVO04-03](https://www.consystec.com/nj/web/spinstance.htm?id=/CVO04-03)
+- [Service Package CVO08-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/CVO08-01(NJDOT))
+- [Service Package CVO09-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/CVO09-01(XCM))
 
 ## Key Elements (24 total)
 
@@ -61,28 +44,39 @@ Freight credentialing, electronic screening, HAZMAT tracking, oversize/overweigh
 
 ## Related Functional Requirements (24 found)
 
-- [Functional Requirements: CV On-Board Cargo Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=145) — implemented by CVO03
-- [Functional Requirements: CVAC Information Exchange](https://www.consystec.com/nj/web/funreq.htm?id=185) — implemented by CVO03, CVO04
-- [Functional Requirements: CVAC Safety and Security Administration](https://www.consystec.com/nj/web/funreq.htm?id=186) — implemented by CVO03
-- [Functional Requirements: CVCE Electronic Screening](https://www.consystec.com/nj/web/funreq.htm?id=187) — implemented by CVO03
-- [Functional Requirements: CV On-Board Electronic Screening Support](https://www.consystec.com/nj/web/funreq.htm?id=189) — implemented by CVO03
-- [Functional Requirements: Fleet Administration](https://www.consystec.com/nj/web/funreq.htm?id=194) — implemented by CVO04
-- [Functional Requirements: TIC Freight-Specific Travel Planning](https://www.consystec.com/nj/web/funreq.htm?id=196) — implemented by CVO09
-- [Functional Requirements: CV On-Board Safety and Security](https://www.consystec.com/nj/web/funreq.htm?id=197) — implemented by CVO03
-- [Functional Requirements: CVCE Citation and Accident Electronic Recording](https://www.consystec.com/nj/web/funreq.htm?id=199) — implemented by CVO03
-- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=201) — implemented by CVO04, CVO09
+- [Functional Requirements: CV On-Board Cargo Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=145)
+- [Functional Requirements: CVAC Information Exchange](https://www.consystec.com/nj/web/funreq.htm?id=185)
+- [Functional Requirements: CVAC Safety and Security Administration](https://www.consystec.com/nj/web/funreq.htm?id=186)
+- [Functional Requirements: CVCE Electronic Screening](https://www.consystec.com/nj/web/funreq.htm?id=187)
+- [Functional Requirements: CV On-Board Electronic Screening Support](https://www.consystec.com/nj/web/funreq.htm?id=189)
+- [Functional Requirements: Fleet Administration](https://www.consystec.com/nj/web/funreq.htm?id=194)
+- [Functional Requirements: TIC Freight-Specific Travel Planning](https://www.consystec.com/nj/web/funreq.htm?id=196)
+- [Functional Requirements: CV On-Board Safety and Security](https://www.consystec.com/nj/web/funreq.htm?id=197)
+- [Functional Requirements: CVCE Citation and Accident Electronic Recording](https://www.consystec.com/nj/web/funreq.htm?id=199)
+- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=201)
 - [Functional Requirements: CCMS Authorization](https://www.consystec.com/nj/web/funreq.htm?id=279)
 - [Functional Requirements: CVAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=301)
-- [Functional Requirements: Fleet Credentials and Taxes Management and Reporting](https://www.consystec.com/nj/web/funreq.htm?id=316) — implemented by CVO04
-- [Functional Requirements: CVCE Weigh-In-Motion](https://www.consystec.com/nj/web/funreq.htm?id=347) — implemented by CVO03
+- [Functional Requirements: Fleet Credentials and Taxes Management and Reporting](https://www.consystec.com/nj/web/funreq.htm?id=316)
+- [Functional Requirements: CVCE Weigh-In-Motion](https://www.consystec.com/nj/web/funreq.htm?id=347)
 - [Functional Requirements: TMC Incident Detection](https://www.consystec.com/nj/web/funreq.htm?id=378)
-- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el105) — implemented by CVO04, CVO09
-- [Functional Requirements: Fleet Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el121) — implemented by CVO04
-- [Functional Requirements: CV On-Board Cargo Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el122) — implemented by CVO03
-- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el425) — implemented by CVO04, CVO09
-- [Functional Requirements: CVCE Citation and Accident Electronic Recording](https://www.consystec.com/nj/web/funreq.htm?id=_el426) — implemented by CVO03
-- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el730) — implemented by CVO04, CVO09
-- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el731) — implemented by CVO04, CVO09
-- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el735) — implemented by CVO04, CVO09
+- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el105)
+- [Functional Requirements: Fleet Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el121)
+- [Functional Requirements: CV On-Board Cargo Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el122)
+- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el425)
+- [Functional Requirements: CVCE Citation and Accident Electronic Recording](https://www.consystec.com/nj/web/funreq.htm?id=_el426)
+- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el730)
+- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el731)
+- [Functional Requirements: CVAC Credentials and Taxes Administration](https://www.consystec.com/nj/web/funreq.htm?id=_el735)
 - [Functional Requirements: CCMS Authorization](https://www.consystec.com/nj/web/funreq.htm?id=_el847)
 
+## Deployment Guidance
+
+When planning a deployment in Commercial Vehicle Operations:
+
+1. **Identify the service packages** that apply to your use case from the list above.
+2. **Review the elements** — these are the systems and devices you will need. Check their Status (Existing vs Planned) to understand what is already deployed.
+3. **Look up the functional requirements** — these define WHAT each element must do. They map directly to RFP/RFI specification sections.
+4. **Check the interfaces** — these define HOW elements communicate. Each interface specifies data flows and applicable standards.
+5. **Reference the standards** — for each interface, the architecture specifies which standards (NTCIP, TMDD, SAE, IEEE, etc.) should be used.
+
+For a DOT preparing an RFI/RFP, the functional requirements are your specification backbone. Each requirement can be traced from service package → element → functional requirement → interface → standard.

@@ -7,25 +7,11 @@ Road weather information systems, mobile weather observations. (also: winter mai
 ### Weather Services
 *RWIS, mobile observations, weather alerts, spot weather impact warning, roadway micro-prediction (also: road weather information system, ESS, environmental sensor station, weather station, road weather station)*
 
-- [mpSH128_WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_WX01-02(XCM))
-- [mpSH130_WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_WX01-02(XCM))
-- [mpSH148_WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_WX01-02(XCM))
-- [mpSH1_WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_WX01-02(XCM))
-- [mpSH204_WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_WX01-02(XCM))
-- [mpSH25_WX01-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH25_WX01-03(NJTA))
-- [mpSH27_WX01-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH27_WX01-03(NJTA))
-- [mpSH74_WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH74_WX01-02(XCM))
-- [mpSH74_WX01-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH74_WX01-03(NJTA))
-- [mpSH74_WX01-05(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH74_WX01-05(NJDOT))
-- [mpSH7_WX01-04(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_WX01-04(NJDOT))
-- [mpSH7_WX01-05(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_WX01-05(NJDOT))
-  - *Implements:* [MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35), [MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=34), [RSE Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=31), [Roadway Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=33), [TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95), [TMC Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=36), [Vehicle Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=30)
-- [mpSH128_WX02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_WX02-01(XCM))
-- [mpSH130_WX02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_WX02-01(XCM))
-- [mpSH148_WX02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_WX02-01(XCM))
-- [mpSH1_WX02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_WX02-01(XCM))
-- [mpSH204_WX02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_WX02-01(XCM))
-  - *Implements:* [MCM Environmental Information Processing](https://www.consystec.com/nj/web/funreq.htm?id=38), [TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95), [TMC Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=36), [Transit Center Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=431)
+- [Service Package WX01-02(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/WX01-02(XCM))
+- [Service Package WX01-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/WX01-03(NJTA))
+- [Service Package WX01-04(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/WX01-04(NJDOT))
+- [Service Package WX01-05(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/WX01-05(NJDOT))
+- [Service Package WX02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/WX02-01(XCM))
 
 ## Key Elements (25 total)
 
@@ -66,18 +52,29 @@ Road weather information systems, mobile weather observations. (also: winter mai
 - [Functional Requirements: MCM Winter Maintenance Management](https://www.consystec.com/nj/web/funreq.htm?id=214)
 - [Functional Requirements: Emergency Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=225)
 - [Functional Requirements: Vehicle Traveler Information Reception](https://www.consystec.com/nj/web/funreq.htm?id=23)
-- [Functional Requirements: Roadway Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=33) — implemented by WX01
-- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=34) — implemented by WX01
-- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35) — implemented by WX01
-- [Functional Requirements: TMC Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=36) — implemented by WX01, WX02
-- [Functional Requirements: MCM Environmental Information Processing](https://www.consystec.com/nj/web/funreq.htm?id=38) — implemented by WX02
-- [Functional Requirements: Transit Center Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=431) — implemented by WX02
+- [Functional Requirements: Roadway Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=33)
+- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=34)
+- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35)
+- [Functional Requirements: TMC Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=36)
+- [Functional Requirements: MCM Environmental Information Processing](https://www.consystec.com/nj/web/funreq.htm?id=38)
+- [Functional Requirements: Transit Center Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=431)
 - [Functional Requirements: TIC Traveler Information Broadcast](https://www.consystec.com/nj/web/funreq.htm?id=55)
 - [Functional Requirements: TIC Connected Vehicle Traveler Info Distribution](https://www.consystec.com/nj/web/funreq.htm?id=83)
-- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el374) — implemented by WX01
-- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el437) — implemented by WX01
-- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el510) — implemented by WX01
+- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el374)
+- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el437)
+- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el510)
 - [Functional Requirements: TIC Connected Vehicle Traveler Info Distribution](https://www.consystec.com/nj/web/funreq.htm?id=_el876)
-- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el887) — implemented by WX01
+- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el887)
 - [Functional Requirements: TIC Connected Vehicle Traveler Info Distribution](https://www.consystec.com/nj/web/funreq.htm?id=_el921)
 
+## Deployment Guidance
+
+When planning a deployment in Weather:
+
+1. **Identify the service packages** that apply to your use case from the list above.
+2. **Review the elements** — these are the systems and devices you will need. Check their Status (Existing vs Planned) to understand what is already deployed.
+3. **Look up the functional requirements** — these define WHAT each element must do. They map directly to RFP/RFI specification sections.
+4. **Check the interfaces** — these define HOW elements communicate. Each interface specifies data flows and applicable standards.
+5. **Reference the standards** — for each interface, the architecture specifies which standards (NTCIP, TMDD, SAE, IEEE, etc.) should be used.
+
+For a DOT preparing an RFI/RFP, the functional requirements are your specification backbone. Each requirement can be traced from service package → element → functional requirement → interface → standard.

@@ -7,42 +7,19 @@ Road weather management, maintenance vehicle tracking, work zone management, inf
 ### Maintenance & Construction
 *RWIS, AVL, work zones, infrastructure health monitoring, signal priority, one-way convoy driving (also: road weather information system, ESS, environmental sensor station, weather station, road weather station; also: construction zone, road work, lane closure, work zone management, WZM)*
 
-- [mpSH25_MC01-02(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH25_MC01-02(NJTA))
-- [mpSH77_MC01-03(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH77_MC01-03(SJTA))
-- [mpSH7_MC01-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_MC01-01(NJDOT))
-  - *Implements:* [MCM Vehicle Tracking](https://www.consystec.com/nj/web/funreq.htm?id=326), [MCV Vehicle Location Tracking](https://www.consystec.com/nj/web/funreq.htm?id=328)
-- [mpSH25_MC04-02(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH25_MC04-02(NJTA))
-- [mpSH74_MC04-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH74_MC04-01(NJDOT))
-- [mpSH7_MC04-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_MC04-01(NJDOT))
-  - *Implements:* [MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35), [MCM Maintenance Decision Support](https://www.consystec.com/nj/web/funreq.htm?id=213), [MCM Winter Maintenance Management](https://www.consystec.com/nj/web/funreq.htm?id=214), [MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=34), [MCV Winter Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=215), [TMC Incident Dispatch Coordination](https://www.consystec.com/nj/web/funreq.htm?id=173)
-- [mpSH128_MC05-04(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_MC05-04(XCM))
-- [mpSH130_MC05-04(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_MC05-04(XCM))
-- [mpSH148_MC05-04(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_MC05-04(XCM))
-- [mpSH1_MC05-04(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_MC05-04(XCM))
-- [mpSH204_MC05-04(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_MC05-04(XCM))
-- [mpSH25_MC05-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH25_MC05-03(NJTA))
-- [mpSH27_MC05-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH27_MC05-03(NJTA))
-- [mpSH7_MC05-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_MC05-02(NJDOT))
-  - *Implements:* [Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=454), [MCM Field Equipment Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=453), [MCM Maintenance Decision Support](https://www.consystec.com/nj/web/funreq.htm?id=213), [MCM Roadway Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=212), [MCV Roadway Maintenance and Construction](https://www.consystec.com/nj/web/funreq.htm?id=216)
-- [mpSH128_MC06-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_MC06-01(XCM))
-- [mpSH130_MC06-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_MC06-01(XCM))
-- [mpSH148_MC06-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_MC06-01(XCM))
-- [mpSH1_MC06-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_MC06-01(XCM))
-- [mpSH204_MC06-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_MC06-01(XCM))
-- [mpSH2_MC06-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH2_MC06-02(NJDOT))
-- [mpSH56_MC06-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH56_MC06-02(NJDOT))
-- [mpSH7_MC06-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_MC06-01(NJDOT))
-- [mpSH7_MC06-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_MC06-02(NJDOT))
-  - *Implements:* [MCM Work Zone Management](https://www.consystec.com/nj/web/funreq.htm?id=53), [MCV Work Zone Support](https://www.consystec.com/nj/web/funreq.htm?id=51), [RSE Traveler Information Communications](https://www.consystec.com/nj/web/funreq.htm?id=22), [Roadway Traffic Information Dissemination](https://www.consystec.com/nj/web/funreq.htm?id=18), [Roadway Work Zone Traffic Control](https://www.consystec.com/nj/web/funreq.htm?id=52), [TIC Traveler Information Broadcast](https://www.consystec.com/nj/web/funreq.htm?id=55), [TMC In-Vehicle Signing Management](https://www.consystec.com/nj/web/funreq.htm?id=76), [TMC Work Zone Traffic Management](https://www.consystec.com/nj/web/funreq.htm?id=69)
-- [mpSH7_MC07-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_MC07-01(NJDOT))
-  - *Implements:* [MCM Work Zone Safety Management](https://www.consystec.com/nj/web/funreq.htm?id=75), [MCV Vehicle Safety Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=49), [RSE Work Zone Safety](https://www.consystec.com/nj/web/funreq.htm?id=50), [Roadway Work Zone Safety](https://www.consystec.com/nj/web/funreq.htm?id=48)
-- [mpSH128_MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_MC08-01(XCM))
-- [mpSH130_MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_MC08-01(XCM))
-- [mpSH148_MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_MC08-01(XCM))
-- [mpSH16_MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH16_MC08-01(XCM))
-- [mpSH1_MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_MC08-01(XCM))
-- [mpSH204_MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_MC08-01(XCM))
-  - *Implements:* [Emergency Response Management](https://www.consystec.com/nj/web/funreq.htm?id=141), [MCM Work Activity Coordination](https://www.consystec.com/nj/web/funreq.htm?id=224), [TMC Work Zone Traffic Management](https://www.consystec.com/nj/web/funreq.htm?id=69), [Transit Center Multi-Modal Coordination](https://www.consystec.com/nj/web/funreq.htm?id=126)
+- [Service Package MC01-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC01-01(NJDOT))
+- [Service Package MC01-02(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC01-02(NJTA))
+- [Service Package MC01-03(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC01-03(SJTA))
+- [Service Package MC04-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC04-01(NJDOT))
+- [Service Package MC04-02(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC04-02(NJTA))
+- [Service Package MC05-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC05-02(NJDOT))
+- [Service Package MC05-03(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC05-03(NJTA))
+- [Service Package MC05-04(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC05-04(XCM))
+- [Service Package MC06-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC06-01(NJDOT))
+- [Service Package MC06-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC06-01(XCM))
+- [Service Package MC06-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC06-02(NJDOT))
+- [Service Package MC07-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC07-01(NJDOT))
+- [Service Package MC08-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/MC08-01(XCM))
 
 ## Key Elements (31 total)
 
@@ -83,52 +60,63 @@ Road weather management, maintenance vehicle tracking, work zone management, inf
 ## Related Functional Requirements (49 found)
 
 - [Functional Requirements: TIC Interactive Traveler Information](https://www.consystec.com/nj/web/funreq.htm?id=177)
-- [Functional Requirements: MCM Roadway Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=212) — implemented by MC05
-- [Functional Requirements: MCM Maintenance Decision Support](https://www.consystec.com/nj/web/funreq.htm?id=213) — implemented by MC04, MC05
-- [Functional Requirements: MCM Winter Maintenance Management](https://www.consystec.com/nj/web/funreq.htm?id=214) — implemented by MC04
-- [Functional Requirements: MCV Winter Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=215) — implemented by MC04
-- [Functional Requirements: MCV Roadway Maintenance and Construction](https://www.consystec.com/nj/web/funreq.htm?id=216) — implemented by MC05
+- [Functional Requirements: MCM Roadway Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=212)
+- [Functional Requirements: MCM Maintenance Decision Support](https://www.consystec.com/nj/web/funreq.htm?id=213)
+- [Functional Requirements: MCM Winter Maintenance Management](https://www.consystec.com/nj/web/funreq.htm?id=214)
+- [Functional Requirements: MCV Winter Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=215)
+- [Functional Requirements: MCV Roadway Maintenance and Construction](https://www.consystec.com/nj/web/funreq.htm?id=216)
 - [Functional Requirements: MCM Incident Management](https://www.consystec.com/nj/web/funreq.htm?id=233)
 - [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=322)
-- [Functional Requirements: MCM Vehicle Tracking](https://www.consystec.com/nj/web/funreq.htm?id=326) — implemented by MC01
-- [Functional Requirements: MCV Vehicle Location Tracking](https://www.consystec.com/nj/web/funreq.htm?id=328) — implemented by MC01
+- [Functional Requirements: MCM Vehicle Tracking](https://www.consystec.com/nj/web/funreq.htm?id=326)
+- [Functional Requirements: MCV Vehicle Location Tracking](https://www.consystec.com/nj/web/funreq.htm?id=328)
 - [Functional Requirements: Transit Vehicle On-Board Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=334)
-- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=34) — implemented by MC04
-- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35) — implemented by MC04
+- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=34)
+- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35)
 - [Functional Requirements: TMC Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=36)
 - [Functional Requirements: TMC Traffic Management Decision Support](https://www.consystec.com/nj/web/funreq.htm?id=383)
 - [Functional Requirements: TMC Roadway Equipment Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=389)
 - [Functional Requirements: Transit Garage Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=394)
-- [Functional Requirements: MCM Field Equipment Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=453) — implemented by MC05
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=454) — implemented by MC05
-- [Functional Requirements: Roadway Work Zone Safety](https://www.consystec.com/nj/web/funreq.htm?id=48) — implemented by MC07
-- [Functional Requirements: MCV Vehicle Safety Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=49) — implemented by MC07
-- [Functional Requirements: RSE Work Zone Safety](https://www.consystec.com/nj/web/funreq.htm?id=50) — implemented by MC07
-- [Functional Requirements: MCV Work Zone Support](https://www.consystec.com/nj/web/funreq.htm?id=51) — implemented by MC06
-- [Functional Requirements: Roadway Work Zone Traffic Control](https://www.consystec.com/nj/web/funreq.htm?id=52) — implemented by MC06
-- [Functional Requirements: MCM Work Zone Management](https://www.consystec.com/nj/web/funreq.htm?id=53) — implemented by MC06
-- [Functional Requirements: TIC Traveler Information Broadcast](https://www.consystec.com/nj/web/funreq.htm?id=55) — implemented by MC06
-- [Functional Requirements: TMC Work Zone Traffic Management](https://www.consystec.com/nj/web/funreq.htm?id=69) — implemented by MC06, MC08
-- [Functional Requirements: MCM Work Zone Safety Management](https://www.consystec.com/nj/web/funreq.htm?id=75) — implemented by MC07
+- [Functional Requirements: MCM Field Equipment Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=453)
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=454)
+- [Functional Requirements: Roadway Work Zone Safety](https://www.consystec.com/nj/web/funreq.htm?id=48)
+- [Functional Requirements: MCV Vehicle Safety Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=49)
+- [Functional Requirements: RSE Work Zone Safety](https://www.consystec.com/nj/web/funreq.htm?id=50)
+- [Functional Requirements: MCV Work Zone Support](https://www.consystec.com/nj/web/funreq.htm?id=51)
+- [Functional Requirements: Roadway Work Zone Traffic Control](https://www.consystec.com/nj/web/funreq.htm?id=52)
+- [Functional Requirements: MCM Work Zone Management](https://www.consystec.com/nj/web/funreq.htm?id=53)
+- [Functional Requirements: TIC Traveler Information Broadcast](https://www.consystec.com/nj/web/funreq.htm?id=55)
+- [Functional Requirements: TMC Work Zone Traffic Management](https://www.consystec.com/nj/web/funreq.htm?id=69)
+- [Functional Requirements: MCM Work Zone Safety Management](https://www.consystec.com/nj/web/funreq.htm?id=75)
 - [Functional Requirements: TIC Connected Vehicle Traveler Info Distribution](https://www.consystec.com/nj/web/funreq.htm?id=83)
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el171) — implemented by MC05
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el171)
 - [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el23)
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el36) — implemented by MC05
-- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el374) — implemented by MC04
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el36)
+- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el374)
 - [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el424)
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el429) — implemented by MC05
-- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el437) — implemented by MC04
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el44) — implemented by MC05
-- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el510) — implemented by MC04
-- [Functional Requirements: MCV Vehicle Location Tracking](https://www.consystec.com/nj/web/funreq.htm?id=_el512) — implemented by MC01
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el716) — implemented by MC05
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el718) — implemented by MC05
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el429)
+- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el437)
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el44)
+- [Functional Requirements: MCV Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=_el510)
+- [Functional Requirements: MCV Vehicle Location Tracking](https://www.consystec.com/nj/web/funreq.htm?id=_el512)
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el716)
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el718)
 - [Functional Requirements: Transit Vehicle On-Board Maintenance](https://www.consystec.com/nj/web/funreq.htm?id=_el818)
 - [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el827)
 - [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el851)
 - [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el863)
 - [Functional Requirements: TIC Connected Vehicle Traveler Info Distribution](https://www.consystec.com/nj/web/funreq.htm?id=_el876)
-- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el887) — implemented by MC04
-- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el900) — implemented by MC05
+- [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el887)
+- [Functional Requirements: Center Field Equipment Management](https://www.consystec.com/nj/web/funreq.htm?id=_el900)
 - [Functional Requirements: TIC Connected Vehicle Traveler Info Distribution](https://www.consystec.com/nj/web/funreq.htm?id=_el921)
 
+## Deployment Guidance
+
+When planning a deployment in Maintenance & Construction:
+
+1. **Identify the service packages** that apply to your use case from the list above.
+2. **Review the elements** — these are the systems and devices you will need. Check their Status (Existing vs Planned) to understand what is already deployed.
+3. **Look up the functional requirements** — these define WHAT each element must do. They map directly to RFP/RFI specification sections.
+4. **Check the interfaces** — these define HOW elements communicate. Each interface specifies data flows and applicable standards.
+5. **Reference the standards** — for each interface, the architecture specifies which standards (NTCIP, TMDD, SAE, IEEE, etc.) should be used.
+
+For a DOT preparing an RFI/RFP, the functional requirements are your specification backbone. Each requirement can be traced from service package → element → functional requirement → interface → standard.

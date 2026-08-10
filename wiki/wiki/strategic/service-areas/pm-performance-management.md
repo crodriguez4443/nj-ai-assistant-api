@@ -7,22 +7,13 @@ Regional planning data, scenario modeling, emissions monitoring.
 ### Performance Management
 *Planning data, performance dashboards, emissions tracking, loading zone management*
 
-- [mpSH127_PM01-01(PA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH127_PM01-01(PA))
-- [mpSH64_PM01-02(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH64_PM01-02(NJT))
-- [mpSH77_PM01-03(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH77_PM01-03(SJTA))
-- [mpSH7_PM01-04(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_PM01-04(NJDOT))
-- [mpSH93_PM01-01(PA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH93_PM01-01(PA))
-  - *Implements:* [Parking Area Management](https://www.consystec.com/nj/web/funreq.htm?id=162), [Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=337), [Parking Management](https://www.consystec.com/nj/web/funreq.htm?id=490), [RSE Parking Management](https://www.consystec.com/nj/web/funreq.htm?id=161), [TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95), [TIC Interactive Traveler Information](https://www.consystec.com/nj/web/funreq.htm?id=177)
-- [mpSH64_PM02-01(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH64_PM02-01(NJT))
-  - *Implements:* [Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=337), [Parking Management](https://www.consystec.com/nj/web/funreq.htm?id=490), [TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95), [TIC Interactive Traveler Information](https://www.consystec.com/nj/web/funreq.htm?id=177)
-- [mpSH127_PM04-01(PA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH127_PM04-01(PA))
-- [mpSH128_PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_PM04-03(XCM))
-- [mpSH130_PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_PM04-03(XCM))
-- [mpSH148_PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_PM04-03(XCM))
-- [mpSH16_PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH16_PM04-03(XCM))
-- [mpSH1_PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_PM04-03(XCM))
-- [mpSH204_PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_PM04-03(XCM))
-  - *Implements:* [Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=337), [TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95), [TMC Multi-Modal Coordination](https://www.consystec.com/nj/web/funreq.htm?id=111), [TMC Traffic Information Dissemination](https://www.consystec.com/nj/web/funreq.htm?id=13), [Transit Center Multi-Modal Coordination](https://www.consystec.com/nj/web/funreq.htm?id=126)
+- [Service Package PM01-01(PA)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM01-01(PA))
+- [Service Package PM01-02(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM01-02(NJT))
+- [Service Package PM01-03(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM01-03(SJTA))
+- [Service Package PM01-04(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM01-04(NJDOT))
+- [Service Package PM02-01(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM02-01(NJT))
+- [Service Package PM04-01(PA)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM04-01(PA))
+- [Service Package PM04-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/PM04-03(XCM))
 
 ## Key Elements (35 total)
 
@@ -72,7 +63,7 @@ Regional planning data, scenario modeling, emissions monitoring.
 - [Functional Requirements: Roadway Emissions Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=21)
 - [Functional Requirements: Archive Situation Data Archival](https://www.consystec.com/nj/web/funreq.htm?id=219)
 - [Functional Requirements: Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=307)
-- [Functional Requirements: Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=337) — implemented by PM01, PM02, PM04
+- [Functional Requirements: Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=337)
 - [Functional Requirements: Roadway Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=350)
 - [Functional Requirements: TMC Traffic Network Performance Evaluation](https://www.consystec.com/nj/web/funreq.htm?id=384)
 - [Functional Requirements: RSE Emissions Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=440)
@@ -83,5 +74,16 @@ Regional planning data, scenario modeling, emissions monitoring.
 - [Functional Requirements: TIC Trip Planning](https://www.consystec.com/nj/web/funreq.htm?id=96)
 - [Functional Requirements: Light Vehicle Trip Planning and Route Guidance](https://www.consystec.com/nj/web/funreq.htm?id=97)
 - [Functional Requirements: Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el38)
-- [Functional Requirements: Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=_el840) — implemented by PM01, PM02, PM04
+- [Functional Requirements: Parking Coordination](https://www.consystec.com/nj/web/funreq.htm?id=_el840)
 
+## Deployment Guidance
+
+When planning a deployment in Performance Management:
+
+1. **Identify the service packages** that apply to your use case from the list above.
+2. **Review the elements** — these are the systems and devices you will need. Check their Status (Existing vs Planned) to understand what is already deployed.
+3. **Look up the functional requirements** — these define WHAT each element must do. They map directly to RFP/RFI specification sections.
+4. **Check the interfaces** — these define HOW elements communicate. Each interface specifies data flows and applicable standards.
+5. **Reference the standards** — for each interface, the architecture specifies which standards (NTCIP, TMDD, SAE, IEEE, etc.) should be used.
+
+For a DOT preparing an RFI/RFP, the functional requirements are your specification backbone. Each requirement can be traced from service package → element → functional requirement → interface → standard.

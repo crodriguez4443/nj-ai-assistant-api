@@ -1,7 +1,7 @@
 # NJDOT — Overview
 
 ## Scope
-This architecture contains **166 elements**, **83 stakeholders**, and **63 unique service package types** (445 total instances including stakeholder-specific variants).
+This architecture contains **166 elements**, **83 stakeholders**, and **63 unique service package types** (167 total instances including stakeholder-specific variants).
 
 Additional content: 332 functional requirements, 489 interfaces, 288 data flows, 276 planning documents, 54 standards bundles, 245 solutions/standards, 214 projects.
 
@@ -114,15 +114,3 @@ Existing: 104, Planned: 61, : 1
 - **RFP/RFI questions**: The service area pages list which functional requirements, interfaces, and standards apply. These map directly to RFP specification sections.
 
 Base URL: https://www.consystec.com/nj/web
-
-## Deployment Guidance (applies to every service area)
-
-When planning a deployment in any service area:
-
-1. **Identify the service packages** that apply to your use case from that service area's page.
-2. **Review the elements** — these are the systems and devices you will need. Check their Status (Existing vs Planned) to understand what is already deployed.
-3. **Look up the functional requirements** — these define WHAT each element must do. They map directly to RFP/RFI specification sections.
-4. **Check the interfaces** — these define HOW elements communicate. Each interface specifies data flows and applicable standards.
-5. **Reference the standards** — for each interface, the architecture specifies which standards (NTCIP, TMDD, SAE, IEEE, etc.) should be used.
-
-For a DOT preparing an RFI/RFP, the functional requirements are your specification backbone. Each requirement can be traced from service package → element → functional requirement → interface → standard.

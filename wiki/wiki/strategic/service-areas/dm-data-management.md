@@ -7,59 +7,18 @@ ITS data archiving, performance measurement, data warehousing.
 ### Data Management
 *ITS data archiving, performance measurement, NPMRDS (also: national performance management research data set, probe data, travel time data, speed data)*
 
-- [mpSH104_DM01-16(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH104_DM01-16(NJTA))
-- [mpSH106_DM01-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-02(NJDOT))
-- [mpSH106_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-03(XCM))
-- [mpSH106_DM01-08(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-08(NJTA))
-- [mpSH106_DM01-09(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-09(SJTA))
-- [mpSH106_DM01-10(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-10(NJT))
-- [mpSH106_DM01-11(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-11(NJT))
-- [mpSH106_DM01-13(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-13(NJT))
-- [mpSH106_DM01-16(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-16(NJTA))
-- [mpSH106_DM01-19(MPOs)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM01-19(MPOs))
-- [mpSH128_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_DM01-03(XCM))
-- [mpSH130_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_DM01-03(XCM))
-- [mpSH148_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_DM01-03(XCM))
-- [mpSH16_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH16_DM01-03(XCM))
-- [mpSH193_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH193_DM01-03(XCM))
-- [mpSH193_DM01-10(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH193_DM01-10(NJT))
-- [mpSH193_DM01-11(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH193_DM01-11(NJT))
-- [mpSH1_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_DM01-03(XCM))
-- [mpSH203_DM01-13(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH203_DM01-13(NJT))
-- [mpSH204_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_DM01-03(XCM))
-- [mpSH217_DM01-13(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH217_DM01-13(NJT))
-- [mpSH238_DM01-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH238_DM01-01(NJDOT))
-- [mpSH238_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH238_DM01-03(XCM))
-- [mpSH238_DM01-11(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH238_DM01-11(NJT))
-- [mpSH238_DM01-19(MPOs)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH238_DM01-19(MPOs))
-- [mpSH25_DM01-08(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH25_DM01-08(NJTA))
-- [mpSH25_DM01-16(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH25_DM01-16(NJTA))
-- [mpSH27_DM01-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH27_DM01-02(NJDOT))
-- [mpSH64_DM01-10(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH64_DM01-10(NJT))
-- [mpSH64_DM01-11(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH64_DM01-11(NJT))
-- [mpSH64_DM01-13(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH64_DM01-13(NJT))
-- [mpSH73_DM01-13(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH73_DM01-13(NJT))
-- [mpSH77_DM01-09(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH77_DM01-09(SJTA))
-- [mpSH7_DM01-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_DM01-01(NJDOT))
-- [mpSH7_DM01-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH7_DM01-02(NJDOT))
-- [mpSH93_DM01-08(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH93_DM01-08(NJTA))
-- [mpSH93_DM01-09(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH93_DM01-09(SJTA))
-- [mpSH99_DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH99_DM01-03(XCM))
-  - *Implements:* [Archive Data Repository](https://www.consystec.com/nj/web/funreq.htm?id=221), [Archive Situation Data Archival](https://www.consystec.com/nj/web/funreq.htm?id=219), [CVAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=301), [Emergency Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=304), [Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=307), [MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=322), [PAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=387), [RSE Situation Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=180), [Roadway Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=350), [TIC Operations Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=318), [TMC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=429), [Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=393)
-- [mpSH106_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM02-01(XCM))
-- [mpSH106_DM02-03(Newark-NJIT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH106_DM02-03(Newark-NJIT))
-- [mpSH128_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH128_DM02-01(XCM))
-- [mpSH130_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH130_DM02-01(XCM))
-- [mpSH148_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH148_DM02-01(XCM))
-- [mpSH16_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH16_DM02-01(XCM))
-- [mpSH193_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH193_DM02-01(XCM))
-- [mpSH193_DM02-03(Newark-NJIT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH193_DM02-03(Newark-NJIT))
-- [mpSH1_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH1_DM02-01(XCM))
-- [mpSH204_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH204_DM02-01(XCM))
-- [mpSH222_DM02-03(Newark-NJIT)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH222_DM02-03(Newark-NJIT))
-- [mpSH238_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH238_DM02-01(XCM))
-- [mpSH99_DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/mpSH99_DM02-01(XCM))
-  - *Implements:* [Archive Data Repository](https://www.consystec.com/nj/web/funreq.htm?id=221), [Archive Government Reporting](https://www.consystec.com/nj/web/funreq.htm?id=222), [Archive On-Line Analysis and Mining](https://www.consystec.com/nj/web/funreq.htm?id=220), [Archive Situation Data Archival](https://www.consystec.com/nj/web/funreq.htm?id=219)
+- [Service Package DM01-01(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-01(NJDOT))
+- [Service Package DM01-02(NJDOT)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-02(NJDOT))
+- [Service Package DM01-03(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-03(XCM))
+- [Service Package DM01-08(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-08(NJTA))
+- [Service Package DM01-09(SJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-09(SJTA))
+- [Service Package DM01-10(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-10(NJT))
+- [Service Package DM01-11(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-11(NJT))
+- [Service Package DM01-13(NJT)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-13(NJT))
+- [Service Package DM01-16(NJTA)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-16(NJTA))
+- [Service Package DM01-19(MPOs)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM01-19(MPOs))
+- [Service Package DM02-01(XCM)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM02-01(XCM))
+- [Service Package DM02-03(Newark-NJIT)](https://www.consystec.com/nj/web/spinstance.htm?id=/DM02-03(Newark-NJIT))
 
 ## Key Elements (47 total)
 
@@ -117,52 +76,63 @@ ITS data archiving, performance measurement, data warehousing.
 
 - [Functional Requirements: RSE Traffic Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=104)
 - [Functional Requirements: TIC Situation Data Management](https://www.consystec.com/nj/web/funreq.htm?id=172)
-- [Functional Requirements: Archive Situation Data Archival](https://www.consystec.com/nj/web/funreq.htm?id=219) — implemented by DM01, DM02
-- [Functional Requirements: Archive On-Line Analysis and Mining](https://www.consystec.com/nj/web/funreq.htm?id=220) — implemented by DM02
-- [Functional Requirements: Archive Government Reporting](https://www.consystec.com/nj/web/funreq.htm?id=222) — implemented by DM02
+- [Functional Requirements: Archive Situation Data Archival](https://www.consystec.com/nj/web/funreq.htm?id=219)
+- [Functional Requirements: Archive On-Line Analysis and Mining](https://www.consystec.com/nj/web/funreq.htm?id=220)
+- [Functional Requirements: Archive Government Reporting](https://www.consystec.com/nj/web/funreq.htm?id=222)
 - [Functional Requirements: DDS Data Collection and Aggregation](https://www.consystec.com/nj/web/funreq.htm?id=234)
-- [Functional Requirements: CVAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=301) — implemented by DM01
-- [Functional Requirements: Emergency Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=304) — implemented by DM01
-- [Functional Requirements: Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=307) — implemented by DM01
-- [Functional Requirements: TIC Operations Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=318) — implemented by DM01
-- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=322) — implemented by DM01
+- [Functional Requirements: CVAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=301)
+- [Functional Requirements: Emergency Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=304)
+- [Functional Requirements: Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=307)
+- [Functional Requirements: TIC Operations Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=318)
+- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=322)
 - [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=35)
-- [Functional Requirements: Roadway Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=350) — implemented by DM01
+- [Functional Requirements: Roadway Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=350)
 - [Functional Requirements: TMC Environmental Monitoring](https://www.consystec.com/nj/web/funreq.htm?id=36)
 - [Functional Requirements: TMC Situation Data Management](https://www.consystec.com/nj/web/funreq.htm?id=380)
-- [Functional Requirements: PAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=387) — implemented by DM01
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=393) — implemented by DM01
-- [Functional Requirements: TMC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=429) — implemented by DM01
+- [Functional Requirements: PAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=387)
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=393)
+- [Functional Requirements: TMC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=429)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=95)
-- [Functional Requirements: Emergency Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el159) — implemented by DM01
+- [Functional Requirements: Emergency Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el159)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el2)
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el204) — implemented by DM01
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el204)
 - [Functional Requirements: TMC Situation Data Management](https://www.consystec.com/nj/web/funreq.htm?id=_el219)
-- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el23) — implemented by DM01
+- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el23)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el254)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el332)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el347)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el349)
-- [Functional Requirements: Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el38) — implemented by DM01
+- [Functional Requirements: Emissions Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el38)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el409)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el416)
-- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el424) — implemented by DM01
+- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el424)
 - [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el437)
-- [Functional Requirements: PAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el49) — implemented by DM01
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el543) — implemented by DM01
+- [Functional Requirements: PAC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el49)
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el543)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el544)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el583)
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el599) — implemented by DM01
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el668) — implemented by DM01
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el599)
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el668)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el800)
-- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el827) — implemented by DM01
+- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el827)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el844)
-- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el851) — implemented by DM01
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el858) — implemented by DM01
-- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el862) — implemented by DM01
-- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el863) — implemented by DM01
+- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el851)
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el858)
+- [Functional Requirements: Transit Center Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el862)
+- [Functional Requirements: MCM Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el863)
 - [Functional Requirements: TMC Situation Data Management](https://www.consystec.com/nj/web/funreq.htm?id=_el864)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el865)
 - [Functional Requirements: MCM Environmental Information Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el887)
 - [Functional Requirements: TIC Data Collection](https://www.consystec.com/nj/web/funreq.htm?id=_el936)
 
+## Deployment Guidance
+
+When planning a deployment in Data Management:
+
+1. **Identify the service packages** that apply to your use case from the list above.
+2. **Review the elements** — these are the systems and devices you will need. Check their Status (Existing vs Planned) to understand what is already deployed.
+3. **Look up the functional requirements** — these define WHAT each element must do. They map directly to RFP/RFI specification sections.
+4. **Check the interfaces** — these define HOW elements communicate. Each interface specifies data flows and applicable standards.
+5. **Reference the standards** — for each interface, the architecture specifies which standards (NTCIP, TMDD, SAE, IEEE, etc.) should be used.
+
+For a DOT preparing an RFI/RFP, the functional requirements are your specification backbone. Each requirement can be traced from service package → element → functional requirement → interface → standard.
